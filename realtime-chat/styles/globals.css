@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* small helper */
+html,body,#__next { height: 100%; }
